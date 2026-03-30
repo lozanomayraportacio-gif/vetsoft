@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Veterinarios - VetSoft</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>VetSoft</h2>
+    <ul>
+        <li><a href="mascotas.html">🐶 Mascotas</a></li>
+        <li><a href="veterinarios.html">👨‍⚕️ Veterinarios</a></li>
+        <li><a href="citas.html">📅 Citas</a></li>
+        <li><a href="propietarios.html">👤 Propietarios</a></li>
+        <li class="cerrar"><a href="index.html">Cerrar sesión</a></li>
+    </ul>
+</div>
+
+<div class="contenido">
+
+    <h1>Gestión de Veterinarios</h1>
+
+    <form class="formulario">
+        <input type="text" placeholder="Nombre del veterinario"required>
+        <input type="text" placeholder="Especialidad"required>
+        <input type="text" placeholder="Teléfono"required>
+        <input type="email" placeholder="Correo electrónico"required>
+
+        <button class="btn-verde" onclick="validarFormulario()">Guardar</button>
+        <button class="btn-azul">Actualizar</button>
+        <button class="btn-gris">Volver</button>
+    </form>
+
+    <h2>Listado de Veterinarios</h2>
+
+    <table border="1" width="100%">
+        <tr>
+            <th>Nombre</th>
+            <th>Especialidad</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+        </tr>
+        <tr>
+            <td>Dr. López</td>
+            <td>Cirugía</td>
+            <td>3001234567</td>
+            <td>lopez@email.com</td>
+        </tr>
+    </table>
+
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

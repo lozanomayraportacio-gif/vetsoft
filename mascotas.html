@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Mascotas</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="sidebar">
+<h2>VetSoft</h2>
+<ul>
+<li><a href="mascotas.html">🐶 Mascotas</a></li>
+<li><a href="veterinarios.html">👨‍⚕️ Veterinarios</a></li>
+<li><a href="citas.html">📅 Citas</a></li>
+<li><a href="propietarios.html">👤 Propietarios</a></li>
+</ul>
+</div>
+
+<div class="contenido">
+<h1>Gestión de Mascotas</h1>
+
+<form class="formulario">
+<label>Nombre de la mascota</label>
+<input type="text" required>
+
+<label>Especie</label>
+<input type="text" required>
+
+<label>Raza</label>
+<input type="text" required>
+
+<label>Edad</label>
+<input type="number" required>
+
+<label>Propietario</label>
+<input type="text" required>
+
+<button class="btn-verde" onclick="validarFormulario()">Guardar</button>
+<button class="btn-azul">Actualizar</button>
+<button class="btn-gris">Volver</button>
+</form>
+
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Citas - VetSoft</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>VetSoft</h2>
+    <ul>
+        <li><a href="mascotas.html">🐶 Mascotas</a></li>
+        <li><a href="veterinarios.html">👨‍⚕️ Veterinarios</a></li>
+        <li><a href="citas.html">📅 Citas</a></li>
+        <li><a href="propietarios.html">👤 Propietarios</a></li>
+        <li class="cerrar"><a href="index.html">Cerrar sesión</a></li>
+    </ul>
+</div>
+
+<div class="contenido">
+
+    <h1>Gestión de Citas</h1>
+
+    <form class="formulario">
+        <input type="text" placeholder="Mascota"required>
+        <input type="text" placeholder="Propietario"required>
+        <input type="text" placeholder="Veterinario"required>
+        <input type="date" required>
+        <input type="time" required>
+        <input type="text" placeholder="Motivo de la consulta"required>
+
+        <button class="btn-verde" onclick="validarFormulario()">Agendar</button>
+        <button class="btn-azul">Actualizar</button>
+        <button class="btn-gris">Volver</button>
+    </form>
+
+    <h2>Listado de Citas</h2>
+
+    <table border="1" width="100%">
+        <tr>
+            <th>Mascota</th>
+            <th>Propietario</th>
+            <th>Veterinario</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>Motivo</th>
+        </tr>
+        <tr>
+            <td>Firulais</td>
+            <td>Juan Pérez</td>
+            <td>Dr. López</td>
+            <td>2024-03-10</td>
+            <td>10:00 AM</td>
+            <td>Vacunación</td>
+        </tr>
+    </table>
+
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
